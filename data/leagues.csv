@@ -1,0 +1,11 @@
+_id,Country,LeagueID,LeagueName,LeagueLevel
+6b12065598b375a9b519d21a,England,1,Premier League,1
+6b12065598b375a9b519d21b,England,2,Championship,2
+6b12065598b375a9b519d21c,Spain,3,La Liga,1
+6b12065598b375a9b519d21d,Spain,4,Segunda Division,2
+6b12065598b375a9b519d21e,Portugal,5,Primeira Liga,1
+6b12065598b375a9b519d21f,Portugal,6,Liga Portugal 2,2
+6b12065598b375a9b519d220,Netherlands,7,Eredivisie,1
+6b12065598b375a9b519d221,Germany,8,Bundesliga,1
+6b12065598b375a9b519d222,Italy,9,Serie A,1
+6b12065598b375a9b519d223,France,10,Ligue 1,1

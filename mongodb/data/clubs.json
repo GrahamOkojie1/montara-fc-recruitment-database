@@ -1,0 +1,128 @@
+[
+  {
+    "ClubID": 1,
+    "Country": "England",
+    "ClubName": "Arsenal",
+    "LeagueID": 1
+  },
+  {
+    "ClubID": 2,
+    "Country": "England",
+    "ClubName": "Liverpool",
+    "LeagueID": 1
+  },
+  {
+    "ClubID": 3,
+    "Country": "England",
+    "ClubName": "Manchester United",
+    "LeagueID": 1
+  },
+  {
+    "ClubID": 4,
+    "Country": "England",
+    "ClubName": "Burnley",
+    "LeagueID": 2
+  },
+  {
+    "ClubID": 5,
+    "Country": "England",
+    "ClubName": "Southampton",
+    "LeagueID": 2
+  },
+  {
+    "ClubID": 6,
+    "Country": "Spain",
+    "ClubName": "Real Madrid",
+    "LeagueID": 3
+  },
+  {
+    "ClubID": 7,
+    "Country": "Spain",
+    "ClubName": "Barcelona",
+    "LeagueID": 3
+  },
+  {
+    "ClubID": 8,
+    "Country": "Spain",
+    "ClubName": "UD Almeria",
+    "LeagueID": 4
+  },
+  {
+    "ClubID": 9,
+    "Country": "Spain",
+    "ClubName": "SD Eibar",
+    "LeagueID": 4
+  },
+  {
+    "ClubID": 10,
+    "Country": "Portugal",
+    "ClubName": "Benfica",
+    "LeagueID": 5
+  },
+  {
+    "ClubID": 11,
+    "Country": "Portugal",
+    "ClubName": "Sporting CP",
+    "LeagueID": 5
+  },
+  {
+    "ClubID": 12,
+    "Country": "Portugal",
+    "ClubName": "Penafiel",
+    "LeagueID": 6
+  },
+  {
+    "ClubID": 13,
+    "Country": "Portugal",
+    "ClubName": "Sporting CP B",
+    "LeagueID": 6
+  },
+  {
+    "ClubID": 14,
+    "Country": "Netherlands",
+    "ClubName": "Ajax",
+    "LeagueID": 7
+  },
+  {
+    "ClubID": 15,
+    "Country": "Netherlands",
+    "ClubName": "PSV Eindhoven",
+    "LeagueID": 7
+  },
+  {
+    "ClubID": 16,
+    "Country": "Germany",
+    "ClubName": "Bayern Munich",
+    "LeagueID": 8
+  },
+  {
+    "ClubID": 17,
+    "Country": "Germany",
+    "ClubName": "Borussia Dortmund",
+    "LeagueID": 8
+  },
+  {
+    "ClubID": 18,
+    "Country": "Italy",
+    "ClubName": "Inter Milan",
+    "LeagueID": 9
+  },
+  {
+    "ClubID": 19,
+    "Country": "Italy",
+    "ClubName": "Juventus",
+    "LeagueID": 9
+  },
+  {
+    "ClubID": 20,
+    "Country": "France",
+    "ClubName": "Paris Saint-Germain",
+    "LeagueID": 10
+  },
+  {
+    "ClubID": 21,
+    "Country": "France",
+    "ClubName": "Marseille",
+    "LeagueID": 10
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "Region": "England",
+    "ScoutID": 1,
+    "LastName": "Murphy",
+    "FirstName": "Daniel",
+    "Specialism": "Attacking Players"
+  },
+  {
+    "Region": "Italy",
+    "ScoutID": 2,
+    "LastName": "Rossi",
+    "FirstName": "Marco",
+    "Specialism": "Defensive Players"
+  },
+  {
+    "Region": "Europe",
+    "ScoutID": 3,
+    "LastName": "Carter",
+    "FirstName": "James",
+    "Specialism": "Midfielders"
+  },
+  {
+    "Region": "Africa",
+    "ScoutID": 4,
+    "LastName": "Okafor",
+    "FirstName": "Samuel",
+    "Specialism": "Youth Development"
+  },
+  {
+    "Region": "Spain",
+    "ScoutID": 5,
+    "LastName": "Fernandez",
+    "FirstName": "Luis",
+    "Specialism": "Goalkeepers"
+  }
+]

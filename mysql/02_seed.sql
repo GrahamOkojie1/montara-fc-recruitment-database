@@ -1,0 +1,162 @@
+-- Rebuilt from final MongoDB CSV exports; original SQL retained separately.
+
+-- Run once on a fresh database.
+
+SET NAMES utf8mb4;
+USE football_recruitment_db;
+
+START TRANSACTION;
+
+INSERT INTO LEAGUE (LeagueID, LeagueName, Country, LeagueLevel) VALUES
+(1, 'Premier League', 'England', 1),
+(2, 'Championship', 'England', 2),
+(3, 'La Liga', 'Spain', 1),
+(4, 'Segunda Division', 'Spain', 2),
+(5, 'Primeira Liga', 'Portugal', 1),
+(6, 'Liga Portugal 2', 'Portugal', 2),
+(7, 'Eredivisie', 'Netherlands', 1),
+(8, 'Bundesliga', 'Germany', 1),
+(9, 'Serie A', 'Italy', 1),
+(10, 'Ligue 1', 'France', 1);
+
+INSERT INTO CLUB (ClubID, ClubName, Country, LeagueID) VALUES
+(1, 'Arsenal', 'England', 1),
+(2, 'Liverpool', 'England', 1),
+(3, 'Manchester United', 'England', 1),
+(4, 'Burnley', 'England', 2),
+(5, 'Southampton', 'England', 2),
+(6, 'Real Madrid', 'Spain', 3),
+(7, 'Barcelona', 'Spain', 3),
+(8, 'UD Almeria', 'Spain', 4),
+(9, 'SD Eibar', 'Spain', 4),
+(10, 'Benfica', 'Portugal', 5),
+(11, 'Sporting CP', 'Portugal', 5),
+(12, 'Penafiel', 'Portugal', 6),
+(13, 'Sporting CP B', 'Portugal', 6),
+(14, 'Ajax', 'Netherlands', 7),
+(15, 'PSV Eindhoven', 'Netherlands', 7),
+(16, 'Bayern Munich', 'Germany', 8),
+(17, 'Borussia Dortmund', 'Germany', 8),
+(18, 'Inter Milan', 'Italy', 9),
+(19, 'Juventus', 'Italy', 9),
+(20, 'Paris Saint-Germain', 'France', 10),
+(21, 'Marseille', 'France', 10);
+
+INSERT INTO SCOUT (ScoutID, FirstName, LastName, Specialism, Region) VALUES
+(1, 'Daniel', 'Murphy', 'Attacking Players', 'England'),
+(2, 'Marco', 'Rossi', 'Defensive Players', 'Italy'),
+(3, 'James', 'Carter', 'Midfielders', 'Europe'),
+(4, 'Samuel', 'Okafor', 'Youth Development', 'Africa'),
+(5, 'Luis', 'Fernandez', 'Goalkeepers', 'Spain');
+
+INSERT INTO PLAYER (PlayerID, FirstName, LastName, DateOfBirth, Nationality, Position, PreferredFoot, ClubID) VALUES
+(1, 'Max', 'Dowman', '2009-12-31', 'England', 'Right Winger', 'Left', 1),
+(2, 'Rio', 'Ngumoha', '2008-08-29', 'England', 'Left Winger', 'Right', 2),
+(3, 'Giovanni', 'Leoni', '2006-12-21', 'Italy', 'Centre Back', 'Right', 2),
+(4, 'Conor', 'Bradley', '2003-07-09', 'Northern Ireland', 'Right Back', 'Right', 2),
+(5, 'Kobbie', 'Mainoo', '2005-04-19', 'England', 'Central Midfielder', 'Right', 3),
+(6, 'Max', 'Weiss', '2004-06-15', 'Germany', 'Goalkeeper', 'Right', 4),
+(7, 'Kuryu', 'Matsuki', '2003-04-30', 'Japan', 'Attacking Midfielder', 'Left', 5),
+(8, 'Romeo', 'Akachukwu', '2006-07-28', 'Ireland', 'Attacking Midfielder', 'Right', 5),
+(9, 'Arda', 'Güler', '2005-02-25', 'Turkey', 'Attacking Midfielder', NULL, 6),
+(10, 'Endrick', 'Felipe Moreira de Sousa', '2006-07-21', 'Brazil', 'Striker', 'Right', 6),
+(11, 'Pau', 'Cubarsí', '2007-01-22', 'Spain', 'Centre Back', NULL, 7),
+(12, 'Lamine', 'Yamal', '2007-07-13', 'Spain', 'Right Winger', NULL, 7),
+(13, 'Quim', 'Junyent', '2007-03-25', 'Spain', 'Central Midfielder', NULL, 8),
+(14, 'Stefan', 'Dzodic', '2005-03-15', 'Serbia', 'Central Midfielder', NULL, 8),
+(15, 'Lucas', 'Núñez', '2006-03-18', 'Spain', 'Central Midfielder', NULL, 9),
+(16, 'Alessandro', 'Circati', '2003-10-10', 'Australia', 'Centre Back', NULL, 10),
+(17, 'Andreas', 'Schjelderup', '2004-06-01', 'Norway', 'Left Winger', NULL, 10),
+(18, 'João', 'Simões', '2007-01-06', 'Portugal', 'Central Midfielder', NULL, 11),
+(19, 'Rafael', 'Nel', '2005-04-03', 'Portugal', 'Striker', 'Right', 11),
+(20, 'Alexéi', 'Rojas', '2005-09-28', 'Colombia', 'Goalkeeper', NULL, 12),
+(21, 'João', 'Muniz', '2005-06-26', 'Portugal', 'Centre Back', NULL, 13),
+(22, 'Bruno', 'Ramos', '2005-01-18', 'Brazil', 'Centre Back', NULL, 13),
+(23, 'Jorthy', 'Mokio', '2008-02-29', 'DR Congo', 'Defensive Midfielder', NULL, 14),
+(24, 'Aaron', 'Bouwman', '2007-08-28', 'Netherlands', 'Centre Back', NULL, 14),
+(25, 'Yarek', 'Gasiorowski', '2005-01-12', 'Spain', 'Centre Back', NULL, 15),
+(26, 'Tom', 'Bischof', '2005-06-28', 'Germany', 'Central Midfielder', NULL, 16),
+(27, 'Jobe', 'Bellingham', '2005-09-23', 'England', 'Central Midfielder', NULL, 17),
+(28, 'Joane', 'Gadou', '2007-01-17', 'France', 'Centre Back', NULL, 17),
+(29, 'Pio', 'Esposito', '2005-06-28', 'Italy', 'Striker', 'Right', 18),
+(30, 'Aleksandar', 'Stankovic', '2005-08-03', 'Serbia', 'Defensive Midfielder', NULL, 18),
+(31, 'Kenan', 'Yildiz', '2005-05-04', 'Turkey', 'Attacking Midfielder', NULL, 19),
+(32, 'Desire', 'Doue', '2005-06-03', 'France', 'Striker', 'Right', 20),
+(33, 'Senny', 'Mayulu', '2006-05-17', 'France', 'Central Midfielder', NULL, 20),
+(34, 'Dro', 'Fernandez', '2008-01-12', 'Spain', 'Central Midfielder', NULL, 20),
+(35, 'Tochukwu', 'Nnadi', '2003-06-30', 'Nigeria', 'Defensive Midfielder', NULL, 21);
+
+INSERT INTO PERFORMANCE (PerformanceID, PlayerID, Season, Competition, Appearances, Starts, MinutesPlayed, Goals, Assists) VALUES
+(1, 1, '2025/26', 'Premier League', 18, 10, 980, 4, 3),
+(2, 2, '2025/26', 'Premier League', 15, 8, 760, 5, 2),
+(3, 3, '2025/26', 'Premier League', 12, 9, 810, 1, 0),
+(4, 4, '2025/26', 'Premier League', 24, 21, 1890, 1, 3),
+(5, 5, '2025/26', 'Premier League', 20, 15, 1350, 2, 2),
+(6, 6, '2025/26', 'Championship', 25, 24, 2160, 0, 0),
+(7, 7, '2025/26', 'Championship', 22, 14, 1260, 5, 4),
+(8, 8, '2025/26', 'Championship', 19, 12, 1080, 3, 2),
+(9, 9, '2025/26', 'La Liga', 20, 16, 1440, 4, 5),
+(10, 10, '2025/26', 'La Liga', 22, 15, 1350, 7, 3),
+(11, 11, '2025/26', 'La Liga', 18, 17, 1530, 0, 0),
+(12, 12, '2025/26', 'La Liga', 25, 22, 1980, 8, 6),
+(13, 13, '2025/26', 'Segunda Division', 20, 14, 1260, 2, 3),
+(14, 14, '2025/26', 'Segunda Division', 23, 20, 1800, 1, 1),
+(15, 15, '2025/26', 'Segunda Division', 16, 12, 1080, 4, 2),
+(16, 16, '2025/26', 'Primeira Liga', 21, 18, 1620, 1, 0),
+(17, 17, '2025/26', 'Primeira Liga', 19, 13, 1170, 6, 4),
+(18, 18, '2025/26', 'Primeira Liga', 17, 10, 900, 3, 5),
+(19, 19, '2025/26', 'Primeira Liga', 15, 8, 720, 7, 1),
+(20, 20, '2025/26', 'Liga Portugal 2', 22, 20, 1800, 0, 0),
+(21, 21, '2025/26', 'Liga Portugal 2', 18, 16, 1440, 1, 0),
+(22, 22, '2025/26', 'Liga Portugal 2', 24, 19, 1710, 2, 2),
+(23, 23, '2025/26', 'Eredivisie', 20, 15, 1350, 1, 4),
+(24, 24, '2025/26', 'Eredivisie', 17, 12, 1080, 0, 1),
+(25, 25, '2025/26', 'Eredivisie', 23, 21, 1890, 2, 1),
+(26, 26, '2025/26', 'Bundesliga', 19, 14, 1260, 3, 4),
+(27, 27, '2025/26', 'Bundesliga', 21, 18, 1620, 4, 3),
+(28, 28, '2025/26', 'Bundesliga', 15, 11, 990, 0, 0),
+(29, 29, '2025/26', 'Serie A', 22, 16, 1440, 8, 2),
+(30, 30, '2025/26', 'Serie A', 18, 13, 1170, 1, 2),
+(31, 31, '2025/26', 'Serie A', 20, 17, 1530, 6, 3),
+(32, 32, '2025/26', 'Ligue 1', 21, 17, 1530, 5, 4),
+(33, 33, '2025/26', 'Ligue 1', 19, 12, 1080, 3, 5),
+(34, 34, '2025/26', 'Ligue 1', 16, 10, 900, 2, 3),
+(35, 35, '2025/26', 'Ligue 1', 20, 18, 1620, 1, 1);
+
+INSERT INTO SCOUTING_REPORT (ReportID, PlayerID, ScoutID, ReportDate, Strengths, Weaknesses, PotentialRating, EstimatedMarketValue, Recommendation) VALUES
+(1, 1, 1, '2026-10-10', 'Excellent pace, dribbling and attacking movement', 'Needs to improve physical strength', 9, 12000000, 'Shortlist'),
+(16, 1, 3, '2026-10-25', 'Excellent attacking movement and technical ability', 'Needs more experience at senior level', 9, 12000000, 'Shortlist'),
+(2, 2, 1, '2026-10-11', 'Strong acceleration and finishing ability', 'Needs more consistency in decision making', 9, 18000000, 'Shortlist'),
+(3, 5, 3, '2026-10-12', 'Good ball control and passing range', 'Needs to contribute more in attacking areas', 8, 35000000, 'Monitor'),
+(4, 9, 3, '2026-10-13', 'Creative passing and excellent technical ability', 'Needs to improve defensive contribution', 9, 45000000, 'Shortlist'),
+(17, 9, 1, '2026-10-26', 'Excellent creativity and attacking vision', 'Needs to improve physical strength', 8, 45000000, 'Monitor'),
+(5, 10, 1, '2026-10-14', 'Strong finishing and attacking awareness', 'Needs to improve consistency', 8, 25000000, 'Shortlist'),
+(6, 11, 2, '2026-10-15', 'Good positioning and defensive awareness', 'Needs to improve aerial strength', 9, 30000000, 'Monitor'),
+(7, 13, 3, '2026-10-16', 'Good vision and passing ability', 'Needs to improve physical development', 8, 5000000, 'Monitor'),
+(8, 15, 4, '2026-10-17', 'Good technical ability and attacking movement', 'Needs to improve decision making', 8, 4000000, 'Shortlist'),
+(9, 16, 2, '2026-10-18', 'Strong defensive positioning and anticipation', 'Needs to improve distribution', 8, 15000000, 'Monitor'),
+(10, 17, 1, '2026-10-19', 'Good movement and finishing ability', 'Needs to improve physical strength', 9, 22000000, 'Shortlist'),
+(18, 17, 3, '2026-10-27', 'Good passing range and attacking awareness', 'Needs to improve defensive positioning', 8, 22000000, 'Monitor'),
+(11, 18, 3, '2026-10-20', 'Good passing range and tactical awareness', 'Needs to improve consistency', 8, 12000000, 'Monitor'),
+(12, 23, 4, '2026-10-21', 'Excellent technical ability and close control', 'Needs to improve physical strength', 9, 10000000, 'Shortlist'),
+(19, 23, 1, '2026-10-28', 'Strong dribbling and attacking intelligence', 'Needs to improve decision making', 9, 10000000, 'Shortlist'),
+(13, 26, 2, '2026-10-22', 'Good passing and positional awareness', 'Needs to improve defensive consistency', 8, 25000000, 'Monitor'),
+(14, 29, 1, '2026-10-23', 'Strong finishing and movement in the box', 'Needs to improve link up play', 9, 30000000, 'Shortlist'),
+(20, 29, 2, '2026-10-29', 'Good movement and pressing ability', 'Needs to improve defensive contribution', 8, 30000000, 'Monitor'),
+(15, 35, 5, '2026-10-24', 'Good reflexes and command of the penalty area', 'Needs to improve distribution under pressure', 8, 8000000, 'Monitor');
+
+INSERT INTO SHORTLIST (ShortlistID, PlayerID, DateAdded, RecruitmentWindow, Status) VALUES
+(1, 1, '2026-10-10', 'Summer 2027', 'Active'),
+(2, 2, '2026-10-11', 'Summer 2027', 'Under Review'),
+(3, 5, '2026-10-12', 'Summer 2027', 'Active'),
+(4, 9, '2026-10-13', 'Summer 2027', 'Active'),
+(5, 10, '2026-10-14', 'Summer 2027', 'Under Review'),
+(6, 13, '2026-10-15', 'January 2027', 'Active'),
+(7, 15, '2026-10-16', 'January 2027', 'Rejected'),
+(8, 17, '2026-10-17', 'Summer 2027', 'Active'),
+(9, 23, '2026-10-18', 'Summer 2027', 'Under Review'),
+(10, 26, '2026-10-19', 'January 2027', 'Withdrawn'),
+(11, 29, '2026-10-20', 'Summer 2027', 'Signed'),
+(12, 35, '2026-10-21', 'January 2027', 'Active');
+
+COMMIT;

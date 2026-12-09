@@ -1,0 +1,62 @@
+[
+  {
+    "Country": "England",
+    "LeagueID": 1,
+    "LeagueName": "Premier League",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "England",
+    "LeagueID": 2,
+    "LeagueName": "Championship",
+    "LeagueLevel": 2
+  },
+  {
+    "Country": "Spain",
+    "LeagueID": 3,
+    "LeagueName": "La Liga",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "Spain",
+    "LeagueID": 4,
+    "LeagueName": "Segunda Division",
+    "LeagueLevel": 2
+  },
+  {
+    "Country": "Portugal",
+    "LeagueID": 5,
+    "LeagueName": "Primeira Liga",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "Portugal",
+    "LeagueID": 6,
+    "LeagueName": "Liga Portugal 2",
+    "LeagueLevel": 2
+  },
+  {
+    "Country": "Netherlands",
+    "LeagueID": 7,
+    "LeagueName": "Eredivisie",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "Germany",
+    "LeagueID": 8,
+    "LeagueName": "Bundesliga",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "Italy",
+    "LeagueID": 9,
+    "LeagueName": "Serie A",
+    "LeagueLevel": 1
+  },
+  {
+    "Country": "France",
+    "LeagueID": 10,
+    "LeagueName": "Ligue 1",
+    "LeagueLevel": 1
+  }
+]

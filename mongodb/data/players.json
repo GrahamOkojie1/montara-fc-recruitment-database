@@ -1,0 +1,1147 @@
+[
+  {
+    "ClubID": 1,
+    "LastName": "Dowman",
+    "PlayerID": 1,
+    "Position": "Right Winger",
+    "FirstName": "Max",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-10",
+        "ShortlistID": 1,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2009-12-31",
+    "Nationality": "England",
+    "Performance": [
+      {
+        "Goals": 4,
+        "Season": "2025/26",
+        "Starts": 10,
+        "Assists": 3,
+        "Appearances": 18,
+        "Competition": "Premier League",
+        "MinutesPlayed": 980,
+        "PerformanceID": 1
+      }
+    ],
+    "PreferredFoot": "Left",
+    "ScoutingReports": [
+      {
+        "ScoutID": 1,
+        "ReportID": 1,
+        "Strengths": "Excellent pace, dribbling and attacking movement",
+        "ReportDate": "2026-10-10",
+        "Weaknesses": "Needs to improve physical strength",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 12000000
+      },
+      {
+        "ScoutID": 3,
+        "ReportID": 16,
+        "Strengths": "Excellent attacking movement and technical ability",
+        "ReportDate": "2026-10-25",
+        "Weaknesses": "Needs more experience at senior level",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 12000000
+      }
+    ]
+  },
+  {
+    "ClubID": 2,
+    "LastName": "Ngumoha",
+    "PlayerID": 2,
+    "Position": "Left Winger",
+    "FirstName": "Rio",
+    "Shortlist": [
+      {
+        "Status": "Under Review",
+        "DateAdded": "2026-10-11",
+        "ShortlistID": 2,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2008-08-29",
+    "Nationality": "England",
+    "Performance": [
+      {
+        "Goals": 5,
+        "Season": "2025/26",
+        "Starts": 8,
+        "Assists": 2,
+        "Appearances": 15,
+        "Competition": "Premier League",
+        "MinutesPlayed": 760,
+        "PerformanceID": 2
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [
+      {
+        "ScoutID": 1,
+        "ReportID": 2,
+        "Strengths": "Strong acceleration and finishing ability",
+        "ReportDate": "2026-10-11",
+        "Weaknesses": "Needs more consistency in decision making",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 18000000
+      }
+    ]
+  },
+  {
+    "ClubID": 2,
+    "LastName": "Leoni",
+    "PlayerID": 3,
+    "Position": "Centre Back",
+    "FirstName": "Giovanni",
+    "DateOfBirth": "2006-12-21",
+    "Nationality": "Italy",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 9,
+        "Assists": 0,
+        "Appearances": 12,
+        "Competition": "Premier League",
+        "MinutesPlayed": 810,
+        "PerformanceID": 3
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 2,
+    "LastName": "Bradley",
+    "PlayerID": 4,
+    "Position": "Right Back",
+    "FirstName": "Conor",
+    "DateOfBirth": "2003-07-09",
+    "Nationality": "Northern Ireland",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 21,
+        "Assists": 3,
+        "Appearances": 24,
+        "Competition": "Premier League",
+        "MinutesPlayed": 1890,
+        "PerformanceID": 4
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 3,
+    "LastName": "Mainoo",
+    "PlayerID": 5,
+    "Position": "Central Midfielder",
+    "FirstName": "Kobbie",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-12",
+        "ShortlistID": 3,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2005-04-19",
+    "Nationality": "England",
+    "Performance": [
+      {
+        "Goals": 2,
+        "Season": "2025/26",
+        "Starts": 15,
+        "Assists": 2,
+        "Appearances": 20,
+        "Competition": "Premier League",
+        "MinutesPlayed": 1350,
+        "PerformanceID": 5
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [
+      {
+        "ScoutID": 3,
+        "ReportID": 3,
+        "Strengths": "Good ball control and passing range",
+        "ReportDate": "2026-10-12",
+        "Weaknesses": "Needs to contribute more in attacking areas",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 35000000
+      }
+    ]
+  },
+  {
+    "ClubID": 4,
+    "LastName": "Weiss",
+    "PlayerID": 6,
+    "Position": "Goalkeeper",
+    "FirstName": "Max",
+    "DateOfBirth": "2004-06-15",
+    "Nationality": "Germany",
+    "Performance": [
+      {
+        "Goals": 0,
+        "Season": "2025/26",
+        "Starts": 24,
+        "Assists": 0,
+        "Appearances": 25,
+        "Competition": "Championship",
+        "MinutesPlayed": 2160,
+        "PerformanceID": 6,
+        "CleanSheets": 9,
+        "SavePercentage": 76.5,
+        "Saves": 85
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 5,
+    "LastName": "Matsuki",
+    "PlayerID": 7,
+    "Position": "Attacking Midfielder",
+    "FirstName": "Kuryu",
+    "DateOfBirth": "2003-04-30",
+    "Nationality": "Japan",
+    "Performance": [
+      {
+        "Goals": 5,
+        "Season": "2025/26",
+        "Starts": 14,
+        "Assists": 4,
+        "Appearances": 22,
+        "Competition": "Championship",
+        "MinutesPlayed": 1260,
+        "PerformanceID": 7
+      }
+    ],
+    "PreferredFoot": "Left",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 5,
+    "LastName": "Akachukwu",
+    "PlayerID": 8,
+    "Position": "Attacking Midfielder",
+    "FirstName": "Romeo",
+    "DateOfBirth": "2006-07-28",
+    "Nationality": "Ireland",
+    "Performance": [
+      {
+        "Goals": 3,
+        "Season": "2025/26",
+        "Starts": 12,
+        "Assists": 2,
+        "Appearances": 19,
+        "Competition": "Championship",
+        "MinutesPlayed": 1080,
+        "PerformanceID": 8
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 6,
+    "LastName": "Güler",
+    "PlayerID": 9,
+    "Position": "Attacking Midfielder",
+    "FirstName": "Arda",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-13",
+        "ShortlistID": 4,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2005-02-25",
+    "Nationality": "Turkey",
+    "Performance": [
+      {
+        "Goals": 4,
+        "Season": "2025/26",
+        "Starts": 16,
+        "Assists": 5,
+        "Appearances": 20,
+        "Competition": "La Liga",
+        "MinutesPlayed": 1440,
+        "PerformanceID": 9
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 3,
+        "ReportID": 4,
+        "Strengths": "Creative passing and excellent technical ability",
+        "ReportDate": "2026-10-13",
+        "Weaknesses": "Needs to improve defensive contribution",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 45000000
+      },
+      {
+        "ScoutID": 1,
+        "ReportID": 17,
+        "Strengths": "Excellent creativity and attacking vision",
+        "ReportDate": "2026-10-26",
+        "Weaknesses": "Needs to improve physical strength",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 45000000
+      }
+    ]
+  },
+  {
+    "ClubID": 6,
+    "LastName": "Felipe Moreira de Sousa",
+    "PlayerID": 10,
+    "Position": "Striker",
+    "FirstName": "Endrick",
+    "Shortlist": [
+      {
+        "Status": "Under Review",
+        "DateAdded": "2026-10-14",
+        "ShortlistID": 5,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2006-07-21",
+    "Nationality": "Brazil",
+    "Performance": [
+      {
+        "Goals": 7,
+        "Season": "2025/26",
+        "Starts": 15,
+        "Assists": 3,
+        "Appearances": 22,
+        "Competition": "La Liga",
+        "MinutesPlayed": 1350,
+        "PerformanceID": 10,
+        "ExpectedGoals": 8.5,
+        "Shots": 65,
+        "ShotsOnTarget": 32
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [
+      {
+        "ScoutID": 1,
+        "ReportID": 5,
+        "Strengths": "Strong finishing and attacking awareness",
+        "ReportDate": "2026-10-14",
+        "Weaknesses": "Needs to improve consistency",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 25000000
+      }
+    ]
+  },
+  {
+    "ClubID": 7,
+    "LastName": "Cubarsí",
+    "PlayerID": 11,
+    "Position": "Centre Back",
+    "FirstName": "Pau",
+    "DateOfBirth": "2007-01-22",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 0,
+        "Season": "2025/26",
+        "Starts": 17,
+        "Assists": 0,
+        "Appearances": 18,
+        "Competition": "La Liga",
+        "MinutesPlayed": 1530,
+        "PerformanceID": 11
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 2,
+        "ReportID": 6,
+        "Strengths": "Good positioning and defensive awareness",
+        "ReportDate": "2026-10-15",
+        "Weaknesses": "Needs to improve aerial strength",
+        "Recommendation": "Monitor",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 30000000
+      }
+    ],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 7,
+    "LastName": "Yamal",
+    "PlayerID": 12,
+    "Position": "Right Winger",
+    "FirstName": "Lamine",
+    "DateOfBirth": "2007-07-13",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 8,
+        "Season": "2025/26",
+        "Starts": 22,
+        "Assists": 6,
+        "Appearances": 25,
+        "Competition": "La Liga",
+        "MinutesPlayed": 1980,
+        "PerformanceID": 12
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 8,
+    "LastName": "Junyent",
+    "PlayerID": 13,
+    "Position": "Central Midfielder",
+    "FirstName": "Quim",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-15",
+        "ShortlistID": 6,
+        "RecruitmentWindow": "January 2027"
+      }
+    ],
+    "DateOfBirth": "2007-03-25",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 2,
+        "Season": "2025/26",
+        "Starts": 14,
+        "Assists": 3,
+        "Appearances": 20,
+        "Competition": "Segunda Division",
+        "MinutesPlayed": 1260,
+        "PerformanceID": 13
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 3,
+        "ReportID": 7,
+        "Strengths": "Good vision and passing ability",
+        "ReportDate": "2026-10-16",
+        "Weaknesses": "Needs to improve physical development",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 5000000
+      }
+    ]
+  },
+  {
+    "ClubID": 8,
+    "LastName": "Dzodic",
+    "PlayerID": 14,
+    "Position": "Central Midfielder",
+    "FirstName": "Stefan",
+    "DateOfBirth": "2005-03-15",
+    "Nationality": "Serbia",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 20,
+        "Assists": 1,
+        "Appearances": 23,
+        "Competition": "Segunda Division",
+        "MinutesPlayed": 1800,
+        "PerformanceID": 14
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 9,
+    "LastName": "Núñez",
+    "PlayerID": 15,
+    "Position": "Central Midfielder",
+    "FirstName": "Lucas",
+    "Shortlist": [
+      {
+        "Status": "Rejected",
+        "DateAdded": "2026-10-16",
+        "ShortlistID": 7,
+        "RecruitmentWindow": "January 2027"
+      }
+    ],
+    "DateOfBirth": "2006-03-18",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 4,
+        "Season": "2025/26",
+        "Starts": 12,
+        "Assists": 2,
+        "Appearances": 16,
+        "Competition": "Segunda Division",
+        "MinutesPlayed": 1080,
+        "PerformanceID": 15
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 4,
+        "ReportID": 8,
+        "Strengths": "Good technical ability and attacking movement",
+        "ReportDate": "2026-10-17",
+        "Weaknesses": "Needs to improve decision making",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 4000000
+      }
+    ]
+  },
+  {
+    "ClubID": 10,
+    "LastName": "Circati",
+    "PlayerID": 16,
+    "Position": "Centre Back",
+    "FirstName": "Alessandro",
+    "DateOfBirth": "2003-10-10",
+    "Nationality": "Australia",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 18,
+        "Assists": 0,
+        "Appearances": 21,
+        "Competition": "Primeira Liga",
+        "MinutesPlayed": 1620,
+        "PerformanceID": 16
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 2,
+        "ReportID": 9,
+        "Strengths": "Strong defensive positioning and anticipation",
+        "ReportDate": "2026-10-18",
+        "Weaknesses": "Needs to improve distribution",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 15000000
+      }
+    ],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 10,
+    "LastName": "Schjelderup",
+    "PlayerID": 17,
+    "Position": "Left Winger",
+    "FirstName": "Andreas",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-17",
+        "ShortlistID": 8,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2004-06-01",
+    "Nationality": "Norway",
+    "Performance": [
+      {
+        "Goals": 6,
+        "Season": "2025/26",
+        "Starts": 13,
+        "Assists": 4,
+        "Appearances": 19,
+        "Competition": "Primeira Liga",
+        "MinutesPlayed": 1170,
+        "PerformanceID": 17
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 1,
+        "ReportID": 10,
+        "Strengths": "Good movement and finishing ability",
+        "ReportDate": "2026-10-19",
+        "Weaknesses": "Needs to improve physical strength",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 22000000
+      },
+      {
+        "ScoutID": 3,
+        "ReportID": 18,
+        "Strengths": "Good passing range and attacking awareness",
+        "ReportDate": "2026-10-27",
+        "Weaknesses": "Needs to improve defensive positioning",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 22000000
+      }
+    ]
+  },
+  {
+    "ClubID": 11,
+    "LastName": "Simões",
+    "PlayerID": 18,
+    "Position": "Central Midfielder",
+    "FirstName": "João",
+    "DateOfBirth": "2007-01-06",
+    "Nationality": "Portugal",
+    "Performance": [
+      {
+        "Goals": 3,
+        "Season": "2025/26",
+        "Starts": 10,
+        "Assists": 5,
+        "Appearances": 17,
+        "Competition": "Primeira Liga",
+        "MinutesPlayed": 900,
+        "PerformanceID": 18
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 3,
+        "ReportID": 11,
+        "Strengths": "Good passing range and tactical awareness",
+        "ReportDate": "2026-10-20",
+        "Weaknesses": "Needs to improve consistency",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 12000000
+      }
+    ],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 11,
+    "LastName": "Nel",
+    "PlayerID": 19,
+    "Position": "Striker",
+    "FirstName": "Rafael",
+    "DateOfBirth": "2005-04-03",
+    "Nationality": "Portugal",
+    "Performance": [
+      {
+        "Goals": 7,
+        "Season": "2025/26",
+        "Starts": 8,
+        "Assists": 1,
+        "Appearances": 15,
+        "Competition": "Primeira Liga",
+        "MinutesPlayed": 720,
+        "PerformanceID": 19
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 12,
+    "LastName": "Rojas",
+    "PlayerID": 20,
+    "Position": "Goalkeeper",
+    "FirstName": "Alexéi",
+    "DateOfBirth": "2005-09-28",
+    "Nationality": "Colombia",
+    "Performance": [
+      {
+        "Goals": 0,
+        "Season": "2025/26",
+        "Starts": 20,
+        "Assists": 0,
+        "Appearances": 22,
+        "Competition": "Liga Portugal 2",
+        "MinutesPlayed": 1800,
+        "PerformanceID": 20
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 13,
+    "LastName": "Muniz",
+    "PlayerID": 21,
+    "Position": "Centre Back",
+    "FirstName": "João",
+    "DateOfBirth": "2005-06-26",
+    "Nationality": "Portugal",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 16,
+        "Assists": 0,
+        "Appearances": 18,
+        "Competition": "Liga Portugal 2",
+        "MinutesPlayed": 1440,
+        "PerformanceID": 21
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 13,
+    "LastName": "Ramos",
+    "PlayerID": 22,
+    "Position": "Centre Back",
+    "FirstName": "Bruno",
+    "DateOfBirth": "2005-01-18",
+    "Nationality": "Brazil",
+    "Performance": [
+      {
+        "Goals": 2,
+        "Season": "2025/26",
+        "Starts": 19,
+        "Assists": 2,
+        "Appearances": 24,
+        "Competition": "Liga Portugal 2",
+        "MinutesPlayed": 1710,
+        "PerformanceID": 22
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 14,
+    "LastName": "Mokio",
+    "PlayerID": 23,
+    "Position": "Defensive Midfielder",
+    "FirstName": "Jorthy",
+    "Shortlist": [
+      {
+        "Status": "Under Review",
+        "DateAdded": "2026-10-18",
+        "ShortlistID": 9,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2008-02-29",
+    "Nationality": "DR Congo",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 15,
+        "Assists": 4,
+        "Appearances": 20,
+        "Competition": "Eredivisie",
+        "MinutesPlayed": 1350,
+        "PerformanceID": 23
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 4,
+        "ReportID": 12,
+        "Strengths": "Excellent technical ability and close control",
+        "ReportDate": "2026-10-21",
+        "Weaknesses": "Needs to improve physical strength",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 10000000
+      },
+      {
+        "ScoutID": 1,
+        "ReportID": 19,
+        "Strengths": "Strong dribbling and attacking intelligence",
+        "ReportDate": "2026-10-28",
+        "Weaknesses": "Needs to improve decision making",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 10000000
+      }
+    ]
+  },
+  {
+    "ClubID": 14,
+    "LastName": "Bouwman",
+    "PlayerID": 24,
+    "Position": "Centre Back",
+    "FirstName": "Aaron",
+    "DateOfBirth": "2007-08-28",
+    "Nationality": "Netherlands",
+    "Performance": [
+      {
+        "Goals": 0,
+        "Season": "2025/26",
+        "Starts": 12,
+        "Assists": 1,
+        "Appearances": 17,
+        "Competition": "Eredivisie",
+        "MinutesPlayed": 1080,
+        "PerformanceID": 24
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 15,
+    "LastName": "Gasiorowski",
+    "PlayerID": 25,
+    "Position": "Centre Back",
+    "FirstName": "Yarek",
+    "DateOfBirth": "2005-01-12",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 2,
+        "Season": "2025/26",
+        "Starts": 21,
+        "Assists": 1,
+        "Appearances": 23,
+        "Competition": "Eredivisie",
+        "MinutesPlayed": 1890,
+        "PerformanceID": 25
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 16,
+    "LastName": "Bischof",
+    "PlayerID": 26,
+    "Position": "Central Midfielder",
+    "FirstName": "Tom",
+    "Shortlist": [
+      {
+        "Status": "Withdrawn",
+        "DateAdded": "2026-10-19",
+        "ShortlistID": 10,
+        "RecruitmentWindow": "January 2027"
+      }
+    ],
+    "DateOfBirth": "2005-06-28",
+    "Nationality": "Germany",
+    "Performance": [
+      {
+        "Goals": 3,
+        "Season": "2025/26",
+        "Starts": 14,
+        "Assists": 4,
+        "Appearances": 19,
+        "Competition": "Bundesliga",
+        "MinutesPlayed": 1260,
+        "PerformanceID": 26
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 2,
+        "ReportID": 13,
+        "Strengths": "Good passing and positional awareness",
+        "ReportDate": "2026-10-22",
+        "Weaknesses": "Needs to improve defensive consistency",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 25000000
+      }
+    ]
+  },
+  {
+    "ClubID": 17,
+    "LastName": "Bellingham",
+    "PlayerID": 27,
+    "Position": "Central Midfielder",
+    "FirstName": "Jobe",
+    "DateOfBirth": "2005-09-23",
+    "Nationality": "England",
+    "Performance": [
+      {
+        "Goals": 4,
+        "Season": "2025/26",
+        "Starts": 18,
+        "Assists": 3,
+        "Appearances": 21,
+        "Competition": "Bundesliga",
+        "MinutesPlayed": 1620,
+        "PerformanceID": 27
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 17,
+    "LastName": "Gadou",
+    "PlayerID": 28,
+    "Position": "Centre Back",
+    "FirstName": "Joane",
+    "DateOfBirth": "2007-01-17",
+    "Nationality": "France",
+    "Performance": [
+      {
+        "Goals": 0,
+        "Season": "2025/26",
+        "Starts": 11,
+        "Assists": 0,
+        "Appearances": 15,
+        "Competition": "Bundesliga",
+        "MinutesPlayed": 990,
+        "PerformanceID": 28
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 18,
+    "LastName": "Esposito",
+    "PlayerID": 29,
+    "Position": "Striker",
+    "FirstName": "Pio",
+    "Shortlist": [
+      {
+        "Status": "Signed",
+        "DateAdded": "2026-10-20",
+        "ShortlistID": 11,
+        "RecruitmentWindow": "Summer 2027"
+      }
+    ],
+    "DateOfBirth": "2005-06-28",
+    "Nationality": "Italy",
+    "Performance": [
+      {
+        "Goals": 8,
+        "Season": "2025/26",
+        "Starts": 16,
+        "Assists": 2,
+        "Appearances": 22,
+        "Competition": "Serie A",
+        "MinutesPlayed": 1440,
+        "PerformanceID": 29
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [
+      {
+        "ScoutID": 1,
+        "ReportID": 14,
+        "Strengths": "Strong finishing and movement in the box",
+        "ReportDate": "2026-10-23",
+        "Weaknesses": "Needs to improve link up play",
+        "Recommendation": "Shortlist",
+        "PotentialRating": 9,
+        "EstimatedMarketValue": 30000000
+      },
+      {
+        "ScoutID": 2,
+        "ReportID": 20,
+        "Strengths": "Good movement and pressing ability",
+        "ReportDate": "2026-10-29",
+        "Weaknesses": "Needs to improve defensive contribution",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 30000000
+      }
+    ]
+  },
+  {
+    "ClubID": 18,
+    "LastName": "Stankovic",
+    "PlayerID": 30,
+    "Position": "Defensive Midfielder",
+    "FirstName": "Aleksandar",
+    "DateOfBirth": "2005-08-03",
+    "Nationality": "Serbia",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 13,
+        "Assists": 2,
+        "Appearances": 18,
+        "Competition": "Serie A",
+        "MinutesPlayed": 1170,
+        "PerformanceID": 30
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 19,
+    "LastName": "Yildiz",
+    "PlayerID": 31,
+    "Position": "Attacking Midfielder",
+    "FirstName": "Kenan",
+    "DateOfBirth": "2005-05-04",
+    "Nationality": "Turkey",
+    "Performance": [
+      {
+        "Goals": 6,
+        "Season": "2025/26",
+        "Starts": 17,
+        "Assists": 3,
+        "Appearances": 20,
+        "Competition": "Serie A",
+        "MinutesPlayed": 1530,
+        "PerformanceID": 31
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 20,
+    "LastName": "Doue",
+    "PlayerID": 32,
+    "Position": "Striker",
+    "FirstName": "Desire",
+    "DateOfBirth": "2005-06-03",
+    "Nationality": "France",
+    "Performance": [
+      {
+        "Goals": 5,
+        "Season": "2025/26",
+        "Starts": 17,
+        "Assists": 4,
+        "Appearances": 21,
+        "Competition": "Ligue 1",
+        "MinutesPlayed": 1530,
+        "PerformanceID": 32
+      }
+    ],
+    "PreferredFoot": "Right",
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 20,
+    "LastName": "Mayulu",
+    "PlayerID": 33,
+    "Position": "Central Midfielder",
+    "FirstName": "Senny",
+    "DateOfBirth": "2006-05-17",
+    "Nationality": "France",
+    "Performance": [
+      {
+        "Goals": 3,
+        "Season": "2025/26",
+        "Starts": 12,
+        "Assists": 5,
+        "Appearances": 19,
+        "Competition": "Ligue 1",
+        "MinutesPlayed": 1080,
+        "PerformanceID": 33
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 20,
+    "LastName": "Fernandez",
+    "PlayerID": 34,
+    "Position": "Central Midfielder",
+    "FirstName": "Dro",
+    "DateOfBirth": "2008-01-12",
+    "Nationality": "Spain",
+    "Performance": [
+      {
+        "Goals": 2,
+        "Season": "2025/26",
+        "Starts": 10,
+        "Assists": 3,
+        "Appearances": 16,
+        "Competition": "Ligue 1",
+        "MinutesPlayed": 900,
+        "PerformanceID": 34
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [],
+    "Shortlist": []
+  },
+  {
+    "ClubID": 21,
+    "LastName": "Nnadi",
+    "PlayerID": 35,
+    "Position": "Defensive Midfielder",
+    "FirstName": "Tochukwu",
+    "Shortlist": [
+      {
+        "Status": "Active",
+        "DateAdded": "2026-10-21",
+        "ShortlistID": 12,
+        "RecruitmentWindow": "January 2027"
+      }
+    ],
+    "DateOfBirth": "2003-06-30",
+    "Nationality": "Nigeria",
+    "Performance": [
+      {
+        "Goals": 1,
+        "Season": "2025/26",
+        "Starts": 18,
+        "Assists": 1,
+        "Appearances": 20,
+        "Competition": "Ligue 1",
+        "MinutesPlayed": 1620,
+        "PerformanceID": 35
+      }
+    ],
+    "PreferredFoot": null,
+    "ScoutingReports": [
+      {
+        "ScoutID": 5,
+        "ReportID": 15,
+        "Strengths": "Good reflexes and command of the penalty area",
+        "ReportDate": "2026-10-24",
+        "Weaknesses": "Needs to improve distribution under pressure",
+        "Recommendation": "Monitor",
+        "PotentialRating": 8,
+        "EstimatedMarketValue": 8000000
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+_id,ClubID,Country,ClubName,LeagueID
+6b12072b98b375a9b519d225,1,England,Arsenal,1
+6b12072b98b375a9b519d226,2,England,Liverpool,1
+6b12072b98b375a9b519d227,3,England,Manchester United,1
+6b12072b98b375a9b519d228,4,England,Burnley,2
+6b12072b98b375a9b519d229,5,England,Southampton,2
+6b12072b98b375a9b519d22a,6,Spain,Real Madrid,3
+6b12072b98b375a9b519d22b,7,Spain,Barcelona,3
+6b12072b98b375a9b519d22c,8,Spain,UD Almeria,4
+6b12072b98b375a9b519d22d,9,Spain,SD Eibar,4
+6b12072b98b375a9b519d22e,10,Portugal,Benfica,5
+6b12072b98b375a9b519d22f,11,Portugal,Sporting CP,5
+6b12072b98b375a9b519d230,12,Portugal,Penafiel,6
+6b12072b98b375a9b519d231,13,Portugal,Sporting CP B,6
+6b12072b98b375a9b519d232,14,Netherlands,Ajax,7
+6b12072b98b375a9b519d233,15,Netherlands,PSV Eindhoven,7
+6b12072b98b375a9b519d234,16,Germany,Bayern Munich,8
+6b12072b98b375a9b519d235,17,Germany,Borussia Dortmund,8
+6b12072b98b375a9b519d236,18,Italy,Inter Milan,9
+6b12072b98b375a9b519d237,19,Italy,Juventus,9
+6b12072b98b375a9b519d238,20,France,Paris Saint-Germain,10
+6b12072b98b375a9b519d239,21,France,Marseille,10
