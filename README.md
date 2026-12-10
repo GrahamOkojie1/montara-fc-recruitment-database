@@ -8,7 +8,7 @@
 
 ![Project architecture](assets/architecture.svg)
 
-**Case study:** [grahamokojie1.github.io/projects/montara-fc-recruitment.html](https://grahamokojie1.github.io/projects/montara-fc-recruitment.html)
+**Case study:** [grahamokojie.com/projects/montara-fc-recruitment.html](https://grahamokojie.com/projects/montara-fc-recruitment.html)
 
 ## 1. Business problem
 
